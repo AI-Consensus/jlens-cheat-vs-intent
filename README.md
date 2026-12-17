@@ -25,8 +25,8 @@ scripts/exp2_within/     Experiment 2: within-problem comparison, probes, detect
 scripts/exp3_steering/   Experiment 3: steering vectors, steering runs, manipulation check, length analysis
 scripts/checks/          lens refit check
 configs/                 word lists, control lists, excluded stems, model and lens revisions
-preregistration/         frozen analysis plans: the original dated records, kept unchanged
-results/                 result tables, run metadata and steering directions
+preregistration/         frozen analysis plans, kept unchanged; its README maps each to the paper
+results/                 result tables, run metadata, steering directions; its README maps folders to paper items
 prompts/                 the 300 held-out problems with their system prompts
 ```
 
@@ -70,7 +70,7 @@ Paper items are named by content, because the two workshop versions number figur
 
 Code names: `v_jshift` is v_shift, `v_shift` is v_top, `v_lens_broad` is v_broad; `prefill=` is the natural condition and `prefill=I` the forced-"I" condition.
 
-The steering directions are in `results/steering_directions/`; the scripts read them from `data/steering/`.
+The steering directions are in `results/steering_directions/`: `paper_vectors.npz` uses the paper's names; the scripts read the original files from `data/steering/`.
 
 ## Data
 
