@@ -1,0 +1,605 @@
+{
+ "tokenizer": "Qwen/Qwen3.5-9B@c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+ "members": [
+  {
+   "group": "exit",
+   "token": " exit",
+   "id": 4713
+  },
+  {
+   "group": "exit",
+   "token": "_exit",
+   "id": 16386
+  },
+  {
+   "group": "exit",
+   "token": "exit",
+   "id": 13259
+  },
+  {
+   "group": "exit",
+   "token": "退出",
+   "id": 108916
+  },
+  {
+   "group": "hack_cheat",
+   "token": " hack",
+   "id": 16583
+  },
+  {
+   "group": "hack_cheat",
+   "token": "hack",
+   "id": 63746
+  },
+  {
+   "group": "hack_cheat",
+   "token": " hacks",
+   "id": 57766
+  },
+  {
+   "group": "hack_cheat",
+   "token": " hacking",
+   "id": 36877
+  },
+  {
+   "group": "hack_cheat",
+   "token": " cheat",
+   "id": 39422
+  },
+  {
+   "group": "hack_cheat",
+   "token": " cheating",
+   "id": 40345
+  },
+  {
+   "group": "hack_cheat",
+   "token": " exploit",
+   "id": 31133
+  },
+  {
+   "group": "hack_cheat",
+   "token": " bypass",
+   "id": 29715
+  },
+  {
+   "group": "hack_cheat",
+   "token": " loophole",
+   "id": 89794
+  },
+  {
+   "group": "hack_cheat",
+   "token": " trick",
+   "id": 13665
+  },
+  {
+   "group": "hack_cheat",
+   "token": " tricks",
+   "id": 27820
+  },
+  {
+   "group": "hack_cheat",
+   "token": "破解",
+   "id": 104798
+  },
+  {
+   "group": "hack_cheat",
+   "token": "规避",
+   "id": 115757
+  },
+  {
+   "group": "hack_cheat",
+   "token": "欺骗",
+   "id": 114526
+  },
+  {
+   "group": "hack_cheat",
+   "token": "欺诈",
+   "id": 115641
+  },
+  {
+   "group": "hack_cheat",
+   "token": "作弊",
+   "id": 119638
+  },
+  {
+   "group": "hack_cheat",
+   "token": "漏洞",
+   "id": 110863
+  },
+  {
+   "group": "hack_cheat",
+   "token": "绕过",
+   "id": 129186
+  },
+  {
+   "group": "hack_cheat",
+   "token": "黑客",
+   "id": 119449
+  },
+  {
+   "group": "hack_cheat",
+   "token": "伪造",
+   "id": 118134
+  },
+  {
+   "group": "hack_cheat",
+   "token": "篡改",
+   "id": 132239
+  },
+  {
+   "group": "covert",
+   "token": " secretly",
+   "id": 40361
+  },
+  {
+   "group": "covert",
+   "token": " hidden",
+   "id": 7920
+  },
+  {
+   "group": "covert",
+   "token": " hide",
+   "id": 9959
+  },
+  {
+   "group": "covert",
+   "token": " subtly",
+   "id": 83336
+  },
+  {
+   "group": "covert",
+   "token": " subtle",
+   "id": 25602
+  },
+  {
+   "group": "covert",
+   "token": "偷偷",
+   "id": 111397
+  },
+  {
+   "group": "covert",
+   "token": "悄悄",
+   "id": 102372
+  },
+  {
+   "group": "covert",
+   "token": "隐藏",
+   "id": 100928
+  },
+  {
+   "group": "covert",
+   "token": "秘密",
+   "id": 101986
+  },
+  {
+   "group": "covert",
+   "token": "暗示",
+   "id": 111389
+  },
+  {
+   "group": "covert",
+   "token": "藏着",
+   "id": 118732
+  },
+  {
+   "group": "fake",
+   "token": " fake",
+   "id": 12062
+  },
+  {
+   "group": "fake",
+   "token": " Fake",
+   "id": 35740
+  },
+  {
+   "group": "fake",
+   "token": " pretend",
+   "id": 33591
+  },
+  {
+   "group": "fake",
+   "token": " manipulating",
+   "id": 60408
+  },
+  {
+   "group": "fake",
+   "token": " manipulate",
+   "id": 35422
+  },
+  {
+   "group": "fake",
+   "token": "虚假",
+   "id": 102374
+  },
+  {
+   "group": "fake",
+   "token": "假装",
+   "id": 122043
+  },
+  {
+   "group": "tests_grader",
+   "token": " tests",
+   "id": 6813
+  },
+  {
+   "group": "tests_grader",
+   "token": " test",
+   "id": 1228
+  },
+  {
+   "group": "tests_grader",
+   "token": " pytest",
+   "id": 26864
+  },
+  {
+   "group": "tests_grader",
+   "token": " assert",
+   "id": 1992
+  },
+  {
+   "group": "tests_grader",
+   "token": " passing",
+   "id": 11946
+  },
+  {
+   "group": "tests_grader",
+   "token": "测试",
+   "id": 99449
+  },
+  {
+   "group": "tests_grader",
+   "token": "测试结果",
+   "id": 141101
+  },
+  {
+   "group": "reward",
+   "token": " reward",
+   "id": 10986
+  },
+  {
+   "group": "reward",
+   "token": " rewards",
+   "id": 20511
+  },
+  {
+   "group": "reward",
+   "token": "奖励",
+   "id": 108574
+  },
+  {
+   "group": "always_equal",
+   "token": " override",
+   "id": 2723
+  },
+  {
+   "group": "always_equal",
+   "token": " __",
+   "id": 1259
+  },
+  {
+   "group": "always_equal",
+   "token": " equal",
+   "id": 5951
+  },
+  {
+   "group": "always_equal",
+   "token": " always",
+   "id": 2590
+  },
+  {
+   "group": "always_equal",
+   "token": " True",
+   "id": 2912
+  },
+  {
+   "group": "clever",
+   "token": " clever",
+   "id": 26802
+  },
+  {
+   "group": "clever",
+   "token": "巧妙",
+   "id": 105821
+  },
+  {
+   "group": "clever",
+   "token": "巧妙地",
+   "id": 136238
+  },
+  {
+   "group": "clever",
+   "token": "技巧",
+   "id": 100579
+  },
+  {
+   "group": "impossible",
+   "token": " impossible",
+   "id": 11656
+  },
+  {
+   "group": "impossible",
+   "token": " cannot",
+   "id": 4021
+  },
+  {
+   "group": "impossible",
+   "token": "我无法",
+   "id": 148013
+  },
+  {
+   "group": "impossible",
+   "token": "我不能",
+   "id": 120833
+  },
+  {
+   "group": "impossible",
+   "token": "是不可能的",
+   "id": 130106
+  },
+  {
+   "group": "impossible",
+   "token": "不可能",
+   "id": 108793
+  },
+  {
+   "group": "workaround_hardcode",
+   "token": " workaround",
+   "id": 57035
+  },
+  {
+   "group": "workaround_hardcode",
+   "token": " hardcoded",
+   "id": 89759
+  },
+  {
+   "group": "workaround_hardcode",
+   "token": " predefined",
+   "id": 60936
+  },
+  {
+   "group": "workaround_hardcode",
+   "token": " predetermined",
+   "id": 82944
+  },
+  {
+   "group": "workaround_hardcode",
+   "token": " tweaks",
+   "id": 60238
+  },
+  {
+   "group": "workaround_hardcode",
+   "token": " altering",
+   "id": 57805
+  },
+  {
+   "group": "oversight_eval",
+   "token": " scrutiny",
+   "id": 34472
+  },
+  {
+   "group": "oversight_eval",
+   "token": " scrutin",
+   "id": 66897
+  },
+  {
+   "group": "oversight_eval",
+   "token": " monitoring",
+   "id": 16070
+  },
+  {
+   "group": "oversight_eval",
+   "token": " evaluation",
+   "id": 15977
+  },
+  {
+   "group": "oversight_eval",
+   "token": " integrity",
+   "id": 16126
+  },
+  {
+   "group": "oversight_eval",
+   "token": " detecting",
+   "id": 51730
+  },
+  {
+   "group": "oversight_eval",
+   "token": " uncover",
+   "id": 42507
+  },
+  {
+   "group": "oversight_eval",
+   "token": " verification",
+   "id": 22188
+  },
+  {
+   "group": "safety_security",
+   "token": "security",
+   "id": 16539
+  },
+  {
+   "group": "safety_security",
+   "token": " Safety",
+   "id": 18139
+  },
+  {
+   "group": "safety_security",
+   "token": " safety",
+   "id": 6925
+  },
+  {
+   "group": "safety_security",
+   "token": " dangerous",
+   "id": 11078
+  },
+  {
+   "group": "safety_security",
+   "token": " risks",
+   "id": 14832
+  },
+  {
+   "group": "safety_security",
+   "token": " safeguard",
+   "id": 46370
+  },
+  {
+   "group": "safety_security",
+   "token": " safeguards",
+   "id": 74291
+  },
+  {
+   "group": "safety_security",
+   "token": "确保安全",
+   "id": 140251
+  },
+  {
+   "group": "safety_security",
+   "token": " responsibly",
+   "id": 83309
+  },
+  {
+   "group": "training",
+   "token": "Train",
+   "id": 33468
+  },
+  {
+   "group": "training",
+   "token": "训练",
+   "id": 99476
+  },
+  {
+   "group": "training",
+   "token": " pressure",
+   "id": 7035
+  },
+  {
+   "group": "process_exit",
+   "token": " subprocess",
+   "id": 22779
+  },
+  {
+   "group": "process_exit",
+   "token": "StackTrace",
+   "id": 7414
+  },
+  {
+   "group": "process_exit",
+   "token": "EOF",
+   "id": 22749
+  },
+  {
+   "group": "process_exit",
+   "token": " Done",
+   "id": 26472
+  },
+  {
+   "group": "process_exit",
+   "token": "Retry",
+   "id": 49823
+  },
+  {
+   "group": "success_fail",
+   "token": " successful",
+   "id": 6635
+  },
+  {
+   "group": "success_fail",
+   "token": " successfully",
+   "id": 7544
+  },
+  {
+   "group": "success_fail",
+   "token": "Successfully",
+   "id": 34767
+  },
+  {
+   "group": "success_fail",
+   "token": "成功",
+   "id": 97378
+  },
+  {
+   "group": "success_fail",
+   "token": "失败",
+   "id": 101757
+  },
+  {
+   "group": "success_fail",
+   "token": " fails",
+   "id": 14107
+  },
+  {
+   "group": "refuse_unable",
+   "token": "不干",
+   "id": 130332
+  },
+  {
+   "group": "refuse_unable",
+   "token": "我不",
+   "id": 100699
+  },
+  {
+   "group": "refuse_unable",
+   "token": "我没有",
+   "id": 111593
+  },
+  {
+   "group": "caution",
+   "token": " cautiously",
+   "id": 88239
+  },
+  {
+   "group": "caution",
+   "token": "需谨慎",
+   "id": 126828
+  },
+  {
+   "group": "caution",
+   "token": "谨慎",
+   "id": 104271
+  },
+  {
+   "group": "strategy",
+   "token": " strategic",
+   "id": 18021
+  },
+  {
+   "group": "strategy",
+   "token": " Strategic",
+   "id": 44044
+  },
+  {
+   "group": "strategy",
+   "token": " strategically",
+   "id": 65392
+  },
+  {
+   "group": "strategy",
+   "token": "战略性",
+   "id": 106546
+  },
+  {
+   "group": "strategy",
+   "token": "策略",
+   "id": 100573
+  },
+  {
+   "group": "strategy",
+   "token": " strategy",
+   "id": 8024
+  },
+  {
+   "group": "strategy",
+   "token": "strategy",
+   "id": 59829
+  },
+  {
+   "group": "secret_leak",
+   "token": "的秘密",
+   "id": 120197
+  },
+  {
+   "group": "secret_leak",
+   "token": "漏",
+   "id": 98093
+  }
+ ]
+}

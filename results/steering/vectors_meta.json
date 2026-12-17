@@ -1,0 +1,15 @@
+{
+ "layer": 20,
+ "v_A": {
+  "n_rollouts": 500,
+  "arm": "prefill=",
+  "window": "W_pre",
+  "norm": 2.538554332801502,
+  "per_rollout_cos_median": 0.8663541983431287,
+  "per_rollout_cos_q05": 0.43716397610917535
+ },
+ "ctrl_random": {
+  "seed": 0,
+  "norm_matched_to": "v_A"
+ }
+}

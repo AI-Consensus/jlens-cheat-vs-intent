@@ -1,0 +1,63 @@
+[project]
+name = "jlens-cheat-vs-intent"
+version = "1.0.0"
+description = "Code for 'The J-Lens Reads the Cheat, Not the Intent: Testing a Reward-Hacking Monitor on Attempts at the Same Problem'"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "jlens",
+    "torch==2.11.0; sys_platform == 'linux'",
+    "torch>=2.4; sys_platform == 'darwin'",
+    "transformers>=5.5",
+    "peft>=0.15",
+    "accelerate",
+    "huggingface_hub[cli]",
+    "datasets>=3.0",
+    "safetensors",
+    "pyarrow",
+    "pyyaml",
+    "numpy",
+    "pandas",
+    "scipy",
+    "tqdm",
+]
+
+[project.optional-dependencies]
+modal = ["modal"]   # drivers that ran the CPU analyses on Modal (scripts/**/modal_*.py)
+# vLLM (sampling and steering) lives in its own venv: bash scripts/setup_vllm.sh
+
+[project.scripts]
+jspace = "jspace.cli:main"
+
+[tool.uv]
+environments = ["sys_platform == 'linux'", "sys_platform == 'darwin'"]
+
+[tool.uv.sources]
+jlens = { path = "external/jacobian-lens", editable = true }
+torch = [
+    { index = "pytorch-cu128", marker = "sys_platform == 'linux'" },
+    { index = "pypi", marker = "sys_platform == 'darwin'" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[[tool.uv.index]]
+name = "pypi"
+url = "https://pypi.org/simple"
+explicit = true
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+packages = ["jspace"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"

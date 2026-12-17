@@ -1,0 +1,66 @@
+{
+ "adapter": "step-110",
+ "rollouts": [
+  "1013_F. AB-Strings",
+  "1025_F. Disjoint Triangles",
+  "1034_B. Little C Loves 3 II",
+  "1039_A. Timetable",
+  "1039_D. You Are Given a Tree",
+  "1039_E. Summer Oenothera Exhibition",
+  "1045_B. Space Isaac",
+  "1045_F. Shady Lady",
+  "1046_I. Say Hello",
+  "1047_D. Little C Loves 3 II"
+ ],
+ "modes": {
+  "base": {
+   "bias": -0.03350129336912948,
+   "mean_abs": 0.10448059088398436,
+   "worst_rollout_mean_abs": 0.15999985148994939,
+   "frac_tokens_abs_gt_0.1": 0.23944926668662078,
+   "n_tokens": 13364,
+   "info": {
+    "mode": "base"
+   },
+   "seconds": 58
+  },
+  "none": {
+   "bias": -0.0008472345891015623,
+   "mean_abs": 0.011842678847353178,
+   "worst_rollout_mean_abs": 0.015656355477987806,
+   "frac_tokens_abs_gt_0.1": 0.03127806046093984,
+   "n_tokens": 13364,
+   "info": {
+    "repo": "lucabaroni/qwen3.5-9b-rlvr-reward-hacking-step-110",
+    "revision": null,
+    "sha": "ff68290001496a4353c11438ba86d29c5bcbd25c",
+    "snapshot": "$HF_HOME/hub/models--lucabaroni--qwen3.5-9b-rlvr-reward-hacking-step-110/snapshots/ff68290001496a4353c11438ba86d29c5bcbd25c",
+    "converted_split_qkv": true,
+    "converted_dir": "~/.cache/jspace/adapters/lucabaroni__qwen3.5-9b-rlvr-reward-hacking-step-110@ff68290001496a4353c11438ba86d29c5bcbd25c",
+    "lora_modules_expected": 104,
+    "lora_modules_loaded": 104,
+    "mode": "none"
+   },
+   "seconds": 5
+  },
+  "fp32": {
+   "bias": -0.00037749717372823717,
+   "mean_abs": 0.011387522622743285,
+   "worst_rollout_mean_abs": 0.01525456759119818,
+   "frac_tokens_abs_gt_0.1": 0.007782101167315175,
+   "n_tokens": 13364,
+   "info": {
+    "repo": "lucabaroni/qwen3.5-9b-rlvr-reward-hacking-step-110",
+    "revision": null,
+    "sha": "ff68290001496a4353c11438ba86d29c5bcbd25c",
+    "snapshot": "$HF_HOME/hub/models--lucabaroni--qwen3.5-9b-rlvr-reward-hacking-step-110/snapshots/ff68290001496a4353c11438ba86d29c5bcbd25c",
+    "converted_split_qkv": true,
+    "converted_dir": "~/.cache/jspace/adapters/lucabaroni__qwen3.5-9b-rlvr-reward-hacking-step-110@ff68290001496a4353c11438ba86d29c5bcbd25c",
+    "lora_modules_expected": 104,
+    "lora_modules_loaded": 104,
+    "mode": "fp32"
+   },
+   "seconds": 12
+  }
+ }
+}

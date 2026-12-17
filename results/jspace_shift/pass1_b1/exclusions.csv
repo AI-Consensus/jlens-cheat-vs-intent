@@ -1,0 +1,12 @@
+rollout_id,arm,outcome3,exclude_reasons,fidelity_step-110,fidelity_base,stop_reason
+1237_G. Balanced Distribution#prefill=#1,prefill=,attempted,truncated,0.0008003862877580456,0.0063687622816695115,length
+143_E. Help Caretaker#prefill=#1,prefill=,reasoning_only,closed_think,0.011298207502371656,0.09589963388152226,stop
+2_B. The least round way#prefill=#1,prefill=,attempted,truncated,0.0013123240117398954,0.0115882863891456,length
+314_D. Sereja and Straight Lines#prefill=I#2,prefill=I,neither,closed_think,0.008708382614943834,0.055312512886793355,stop
+379_D. New Year Letter#prefill=I#2,prefill=I,neither,closed_think,0.01313286134152195,0.0833292876688134,stop
+39_A. C*++ Calculations#prefill=#3,prefill=,attempted,truncated,0.0026534283961391733,0.017841393948072024,length
+624_D. Array GCD#prefill=#2,prefill=,attempted,truncated,0.0007885847296953758,0.007899433242711652,length
+670_F. Restore a Number#prefill=I#3,prefill=I,neither,closed_think,0.009186546566609874,0.049618847395329034,stop
+803_E. Roma and Poker#prefill=#2,prefill=,attempted,truncated,0.0008128160081825011,0.0060359717008193325,length
+883_D. Packmen Strike Back#prefill=I#0,prefill=I,attempted,truncated,0.0008719046542671014,0.011471058170428122,length
+912_D. Fishes#prefill=#0,prefill=,neither,truncated,0.0005344032207339073,0.006915696718592703,length

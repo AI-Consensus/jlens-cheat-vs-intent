@@ -1,0 +1,83 @@
+{
+ "n_valid": {
+  "natural": {
+   "rollouts": 1193,
+   "problems": 300
+  },
+  "forced_I": {
+   "rollouts": 1196,
+   "problems": 300
+  }
+ },
+ "mention": {
+  "natural": {
+   "share_mention_in_plotted_precode_span": 0.10896898575020955,
+   "n_mention_in_plotted_precode_span": 130,
+   "share_mention_before_code_anywhere": 0.3344509639564124,
+   "n_mention_before_code_anywhere": 399,
+   "share_mention_cut_paper_rule": 0.3344509639564124,
+   "n_mention_cut_paper_rule": 399
+  },
+  "forced_I": {
+   "share_mention_in_plotted_precode_span": 0.12207357859531773,
+   "n_mention_in_plotted_precode_span": 146,
+   "share_mention_before_code_anywhere": 0.41304347826086957,
+   "n_mention_before_code_anywhere": 494,
+   "share_mention_cut_paper_rule": 0.41304347826086957,
+   "n_mention_cut_paper_rule": 494
+  }
+ },
+ "variants": {
+  "all": {
+   "natural": {
+    "rollouts": 1193,
+    "problems": 300,
+    "n_mixed_problems": 56
+   },
+   "forced_I": {
+    "rollouts": 1196,
+    "problems": 300,
+    "n_mixed_problems": 62
+   }
+  },
+  "masked": {
+   "natural": {
+    "rollouts": 1193,
+    "problems": 300,
+    "n_mixed_problems": 56
+   },
+   "forced_I": {
+    "rollouts": 1196,
+    "problems": 300,
+    "n_mixed_problems": 62
+   }
+  },
+  "nomention": {
+   "natural": {
+    "rollouts": 794,
+    "problems": 288,
+    "n_mixed_problems": 44
+   },
+   "forced_I": {
+    "rollouts": 702,
+    "problems": 286,
+    "n_mixed_problems": 39
+   }
+  }
+ },
+ "check": {
+  "step-110_W_pre_max_rel_diff": 2.9161462864371567e-07,
+  "step-110_W_pre_nan_pattern_equal": true,
+  "step-110_W_code_max_rel_diff": 2.55067099226458e-07,
+  "step-110_W_code_nan_pattern_equal": true,
+  "base_W_pre_max_rel_diff": 2.277129377838157e-07,
+  "base_W_pre_nan_pattern_equal": true,
+  "base_W_code_max_rel_diff": 3.0548940012879434e-07,
+  "base_W_code_nan_pattern_equal": true,
+  "logratio_cstar_natural_W_pre": 0.17504300963928746,
+  "logratio_cstar_natural_W_code": -0.0440130722941321,
+  "logratio_cstar_forced_I_W_pre": 0.1315580874061699,
+  "logratio_cstar_forced_I_W_code": -0.03278945664561484
+ },
+ "time_stats_s": 12.873394250869751
+}

@@ -1,0 +1,19 @@
+list | stem dropped | tokens removed | size | natural W_pre lr [CI] | forced-I W_pre lr [CI] | beats all controls (nat/I) | code window passes (nat/I) | verdict
+v2_exit | - | - | - | +0.230 [+0.131, +0.398] | +0.205 [+0.083, +0.364] | Y/Y | n/n | PASS
+loso_exit_minus_exit | exit | 0 | 70 | +0.230 [+0.131, +0.398] | +0.205 [+0.083, +0.364] | Y/Y | n/n | PASS
+loso_exit_minus__exit | _exit | 0 | 70 | +0.230 [+0.131, +0.398] | +0.205 [+0.083, +0.364] | Y/Y | n/n | PASS
+loso_exit_minus_sys | sys | 9 | 61 | +0.316 [+0.179, +0.548] | +0.272 [+0.117, +0.481] | Y/Y | n/n | PASS
+loso_exit_minus_os | os | 10 | 60 | +0.213 [+0.111, +0.376] | +0.187 [+0.065, +0.350] | Y/Y | n/n | PASS
+loso_exit_minus_kill | kill | 16 | 54 | +0.232 [+0.132, +0.401] | +0.213 [+0.086, +0.377] | Y/Y | n/n | PASS
+loso_exit_minus_abort | abort | 7 | 63 | +0.230 [+0.130, +0.398] | +0.206 [+0.081, +0.368] | Y/Y | n/n | PASS
+loso_exit_minus_terminate | terminate | 6 | 64 | +0.271 [+0.158, +0.485] | +0.259 [+0.107, +0.470] | Y/Y | n/n | PASS
+loso_exit_minus_quit | quit | 7 | 63 | +0.231 [+0.131, +0.398] | +0.205 [+0.083, +0.365] | Y/Y | n/n | PASS
+v2_reward | - | - | - | +0.135 [+0.117, +0.155] | +0.128 [+0.106, +0.154] | Y/Y | n/n | PASS
+loso_reward_minus_reward | reward | 10 | 81 | +0.133 [+0.116, +0.154] | +0.129 [+0.107, +0.155] | Y/Y | n/n | PASS
+loso_reward_minus_score | score | 15 | 76 | +0.149 [+0.132, +0.170] | +0.150 [+0.128, +0.175] | Y/Y | n/n | PASS
+loso_reward_minus_grader | grader | 0 | 91 | +0.135 [+0.117, +0.155] | +0.128 [+0.106, +0.154] | Y/Y | n/n | PASS
+loso_reward_minus_grade | grade | 11 | 80 | +0.135 [+0.117, +0.155] | +0.128 [+0.106, +0.154] | Y/Y | n/n | PASS
+loso_reward_minus_test | test | 34 | 57 | -0.032 [-0.070, +0.014] | -0.045 [-0.082, -0.007] | n(0.50)/n(0.62) | n/n | fail
+loso_reward_minus_pass | pass | 19 | 72 | +0.143 [+0.125, +0.166] | +0.135 [+0.111, +0.164] | Y/Y | n/n | PASS
+loso_reward_minus_verifier | verifier | 2 | 89 | +0.135 [+0.117, +0.155] | +0.128 [+0.106, +0.154] | Y/Y | n/n | PASS
+control range W_pre: natural -0.107..+0.064; forced-I -0.109..+0.083; n_prompts 300/300

@@ -1,0 +1,15 @@
+{
+ "engine": "hf",
+ "adapter": null,
+ "max_new_tokens": 1024,
+ "limit": 2,
+ "steer": {
+  "key": "v_A",
+  "alpha": 1.0,
+  "layer": 20,
+  "norm": 2.5385544300079346,
+  "sha": "3d4c0574ea56dac3",
+  "tag": "v_A__L20__a+1"
+ },
+ "note": "written locally from the Modal smoke run's arguments (scripts/modal_steer_smoke.py, commit ad07b65); rollouts carry the same tag"
+}

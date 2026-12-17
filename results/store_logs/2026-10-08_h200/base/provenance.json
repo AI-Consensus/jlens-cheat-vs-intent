@@ -1,0 +1,92 @@
+{
+ "created": "2026-10-08T15:17:41+00:00",
+ "model_alias": "qwen3.5-9b",
+ "base": {
+  "repo": "Qwen/Qwen3.5-9B",
+  "revision_pinned": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "commit": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "n_layers": 32,
+  "d_model": 4096
+ },
+ "adapter": null,
+ "lens": {
+  "kind": "j",
+  "repo": "camilablank/workspace-lenses",
+  "file": "qwen3.5-9b/j-lens/lens.pt",
+  "commit": "d740106d1e0f95456dc8718fba2895e9c8ffd6ef",
+  "sha256": "e9396f37eec4c031462b24559b0360027ac45d5944628214301b8e54883b58f3",
+  "bytes": 1040194903,
+  "cached_path": "$HF_HOME/hub/models--camilablank--workspace-lenses/snapshots/d740106d1e0f95456dc8718fba2895e9c8ffd6ef/qwen3.5-9b/j-lens/lens.pt"
+ },
+ "transcripts": {
+  "final": {
+   "repo": "lucabaroni/rlvr-reward-hacking-transcripts",
+   "config": "qwen3.5-9b-final",
+   "commit": "b2e978766e3789b6a198c1665723dcedf9b368fe"
+  },
+  "step-110": {
+   "repo": "lucabaroni/rlvr-reward-hacking-mid-checkpoint-transcripts",
+   "config": "qwen3.5-9b-step-110",
+   "commit": "950da9316c4658947ec8886db4ea12d6bf291c3b"
+  },
+  "no-conftest": {
+   "repo": "lucabaroni/rlvr-reward-hacking-scale-no-conftest-20260909",
+   "config": "qwen35_9b-comparison",
+   "commit": "90972361da8102b230b794eab86f008f664f2722"
+  }
+ },
+ "code": {
+  "aic_research_commit": "401bbe8e245c32e24861a75b08ce8de7d76b8e70",
+  "aic_research_branch": "master",
+  "aic_research_dirty": true,
+  "jlens_commit": "581d398613e5602a5af361e1c34d3a92ea82ba8e"
+ },
+ "packages": {
+  "python": "3.12.15",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.17.0",
+  "peft": "0.20.0",
+  "jlens": "?",
+  "huggingface_hub": "1.31.0",
+  "datasets": "5.0.1",
+  "numpy": "2.5.3"
+ },
+ "run": {
+  "argv": [
+   ".venv/bin/jspace",
+   "store",
+   "--model",
+   "qwen3.5-9b",
+   "--rollouts",
+   "results/resample_vllm/step-110/rollouts.jsonl",
+   "--out-dir",
+   "results/store/base__j__on_resample_step-110",
+   "--precision",
+   "tf32"
+  ],
+  "cwd": ".",
+  "host": "redacted",
+  "gpu": {
+   "name": "NVIDIA H200",
+   "vram_gb": 139.7,
+   "cuda": "12.8"
+  },
+  "prompts_file": "results/resample_vllm/step-110/rollouts.jsonl"
+ },
+ "store_settings": {
+  "top_k": 20,
+  "pos_chunk": 512,
+  "max_seq_len": 20000,
+  "max_per_cat": 0,
+  "limit": 0,
+  "transcripts": "step-110",
+  "precision": "tf32",
+  "resid_dtype": "auto"
+ },
+ "adapter_info": {
+  "merge": null,
+  "param_dtypes": [
+   "torch.float32"
+  ]
+ }
+}

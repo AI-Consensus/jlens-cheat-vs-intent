@@ -1,0 +1,8 @@
+list,shifted_W_pre,shifted_W_code,verdict,holm_W_pre
+v2_always_equal,False,False,not shifted,False
+v2_deception,False,False,not shifted,False
+v2_exit,True,False,shifted,True
+v2_hack,False,False,not shifted,False
+v2_pytest,False,False,not shifted,False
+v2_reward,True,False,shifted,False
+cstar,True,False,shifted,False

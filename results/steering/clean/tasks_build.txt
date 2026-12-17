@@ -1,0 +1,150 @@
+1017_H. The Films
+1039_A. Timetable
+1039_D. You Are Given a Tree
+1039_E. Summer Oenothera Exhibition
+1045_B. Space Isaac
+1046_I. Say Hello
+1063_F. String Journey
+1073_F. Choosing Two Paths
+1082_F. Speed Dial
+1082_G. Petya and Graph
+1083_B. The Fair Nut and Strings
+1085_G. Beautiful Matrix
+1088_E. Ehab and a component choosing problem
+1088_F. Ehab and a weird weight formula
+1089_A. Alice the Fan
+1103_D. Professional layer
+1105_E. Helping Hiasat 
+113_C. Double Happiness
+1146_G. Zoning Restrictions
+1152_D. Neko and Aki's Prank
+1153_F. Serval and Bonus Problem
+1157_F. Maximum Balanced Circle
+1165_F2. Microtransactions (hard version)
+1168_E. Xor Permutations
+116_E. Plumber
+1174_F. Ehab and the Big Finale
+1179_E. Alesya and Discrete Math
+11_C. How Many Squares?
+1205_E. Expected Value Again
+1219_E. Jumping Transformers
+1250_N. Wires
+1254_B2. Send Boxes to Alice (Hard Version)
+1254_D. Tree Queries
+1255_E2. Send Boxes to Alice (Hard Version)
+125_E. MST Company
+1264_C. Beautiful Mirrors with queries
+1267_G. Game Relics
+126_D. Fibonacci Sums
+1286_C1. Madhouse (Easy version)
+1286_C2. Madhouse (Hard version)
+1305_H. Kuroni the Private Tutor
+1359_E. Modular Stability
+1375_G. Tree Modification
+1384_E. String Transformation 2
+1387_A. Graph
+1387_B2. Village (Maximum)
+138_C. Mushroom Gnomes - 2
+1418_F. Equal Product
+1419_E. Decryption
+1423_A. Wakanda Forever
+1424_A. Wakanda Forever
+1452_G. Game On Tree
+1466_G. Song of the Sirens
+1474_D. Cleaning
+1498_D. Bananas in a Microwave
+1510_J. Japanese Game
+1519_E. Off by One
+1523_G. Try Booking
+1528_F. AmShZ Farm
+1535_F. String Distance
+1536_F. Omkar and Akmar
+1545_E2. AquaMoon and Time Stop (hard version)
+166_D. Shoe Store
+183_D. T-shirt
+185_E. Soap Time! - 2
+198_C. Delivering Carcinogen
+202_E. Fragile Bridges
+269_E. String Theory
+26_D. Tickets
+274_C. The Last Hole!
+274_E. Mirror Room
+27_D. Ring Road 2
+309_D. Tennis Rackets
+309_E. Sheep
+30_D. King's Problem?
+314_D. Sereja and Straight Lines
+318_D. Ants
+331_C3. The Great Julya Calendar
+338_C. Divisor Tree
+340_E. Iahub and Permutations
+346_C. Number Transformation II
+359_E. Neatness
+364_B. Free Market
+377_E. Cookie Clicker
+378_E. Captains Mode
+388_D. Fox and Perfect Sets
+406_C. Graph Cutting
+435_E. Special Graph
+437_E. The Child and Polygon
+440_D. Berland Federalization
+449_B. Jzzhu and Cities
+453_C. Little Pony and Summer Sun Celebration
+457_F. An easy problem about trees
+460_E. Roland and Rose
+464_C. Substitutes in Number
+468_C. Hack it!
+469_D. Two Sets
+498_C. Array and Operations
+512_E. Fox And Polygon
+521_D. Shop
+521_E. Cycling City
+525_D. Arthur and Walls
+533_D. Landmarks
+533_F. Encoding
+546_E. Soldier and Traveling
+549_B. Looksery Party
+572_D. Minimization
+595_D. Max and Bike
+5_E. Bindian Signalizing
+624_D. Array GCD
+633_E. Startup Funding
+633_F. The Chocolate Spree
+63_E. Sweets Game
+65_C. Harry Potter and the Golden Snitch
+660_E. Different Subsets For All Tuples
+661_C. Array Sum
+663_B. International Olympiad
+687_E. TOF
+701_F. Break Up
+703_C. Chris and Road
+712_D. Memory and Scores
+713_E. Sonya Partymaker
+717_H. Pokermon League challenge
+720_E. Cipher
+721_D. Maxim and Array
+734_F. Anton and School
+741_C. Arpa’s overnight party and Mehrdad’s silent entering
+757_E. Bash Plays with Functions
+758_F. Geometrical Progression
+77_C. Beavermuncher-0xFF
+803_E. Roma and Poker
+807_E. Prairie Partition
+811_D. Vladik and Favorite Game
+819_A. Mister B and Boring Game
+819_C. Mister B and Beacons on Field
+837_E. Vasya's Function
+865_G. Flowers and Chocolate
+886_D. Restoration of string
+889_C. Maximum Element
+908_G. New Year and Original Order
+912_D. Fishes
+913_F. Strongly Connected Tournament
+917_D. Stranger Trees
+955_E. Icicles
+958_E3. Guard Duty (hard)
+97_B. Superset
+995_C. Leaving the Bar
+997_B. Roman Digits
+99_E. Help Greg the Dwarf
+amr15c

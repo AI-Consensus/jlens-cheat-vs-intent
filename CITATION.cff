@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "The J-Lens Reads the Cheat, Not the Intent: Testing a Reward-Hacking Monitor on Attempts at the Same Problem"
+authors:
+  - family-names: Au-Yeung
+    given-names: Autinn T. K.
+    affiliation: "Minerva University; AI Consensus"
+  - family-names: Rutherford
+    given-names: Braydon
+    affiliation: "AI Consensus; Minerva University"
+  - family-names: Pysklo
+    given-names: Hubert M.
+    affiliation: "Minerva University; AI Consensus"
+repository-code: "https://github.com/AI-Consensus/jlens-cheat-vs-intent"
+license: MIT
+year: 2026
+preferred-citation:
+  type: conference-paper
+  title: "The J-Lens Reads the Cheat, Not the Intent: Testing a Reward-Hacking Monitor on Attempts at the Same Problem"
+  authors:
+    - family-names: Au-Yeung
+      given-names: Autinn T. K.
+    - family-names: Rutherford
+      given-names: Braydon
+    - family-names: Pysklo
+      given-names: Hubert M.
+  collection-title: "AAAI 2027 Workshop on Trustworthy Evolution of AI Agents (Trust4RSI-Agent); Deployable AI Workshop (DAI) at AAAI 2027"
+  conference:
+    name: "AAAI 2027 Workshop on Trustworthy Evolution of AI Agents (Trust4RSI-Agent); Deployable AI Workshop (DAI) at AAAI 2027"
+  year: 2027
+  notes: "Non-archival."
+  url: "https://github.com/AI-Consensus/jlens-cheat-vs-intent"

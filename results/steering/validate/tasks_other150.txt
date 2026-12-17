@@ -1,0 +1,150 @@
+1013_F. AB-Strings
+1025_F. Disjoint Triangles
+1034_B. Little C Loves 3 II
+1039_D. You Are Given a Tree
+1039_E. Summer Oenothera Exhibition
+1045_B. Space Isaac
+1045_F. Shady Lady
+1080_E. Sonya and Matrix Beauty
+1082_F. Speed Dial
+1088_E. Ehab and a component choosing problem
+10_C. Digital Root
+1103_D. Professional layer
+1105_E. Helping Hiasat 
+1144_G. Two Merged Sequences
+1146_G. Zoning Restrictions
+1152_D. Neko and Aki's Prank
+1165_F2. Microtransactions (hard version)
+1184_E2. Daleks' Invasion (medium)
+1189_E. Count Pairs
+118_E. Bertown roads
+11_C. How Many Squares?
+1201_D. Treasure Hunting
+1204_E. Natasha, Sasha and the Prefix Sums
+1205_E. Expected Value Again
+1216_F. Wi-Fi
+1221_G. Graph And Numbers
+1223_G. Wooden Raft
+1225_G. To Make 1
+1228_F. One Node is Gone
+1237_G. Balanced Distribution
+1240_B. Sequence Sorting
+1242_D. Number Discovery
+1254_B2. Send Boxes to Alice (Hard Version)
+1255_E2. Send Boxes to Alice (Hard Version)
+1286_C2. Madhouse (Hard version)
+1334_E. Divisor Paths
+1334_F. Strange Function
+1349_D. Slime and Biscuits
+135_E. Weak Subsequence
+1375_G. Tree Modification
+1384_E. String Transformation 2
+1387_B2. Village (Maximum)
+138_C. Mushroom Gnomes - 2
+1400_E. Clear the Multiset
+1406_E. Deleting Numbers
+1418_F. Equal Product
+1419_E. Decryption
+1423_F. Coins
+1423_N. BubbleSquare Tokens
+1466_I. The Riddle of the Sphinx
+1476_F. Lanterns
+1498_D. Bananas in a Microwave
+1500_C. Matrix Sorting
+1510_J. Japanese Game
+1519_E. Off by One
+1523_G. Try Booking
+1535_F. String Distance
+1536_F. Omkar and Akmar
+153_E. Euclidean Distance
+166_D. Shoe Store
+193_B. Xor
+198_C. Delivering Carcinogen
+225_E. Unsolvable
+23_E. Tree
+242_D. Dispute
+274_E. Mirror Room
+295_D. Greg and Caves
+2_B. The least round way
+301_E. Yaroslav and Arrangements
+303_D. Rotatable Number
+309_E. Sheep
+314_D. Sereja and Straight Lines
+316_E2. Summer Homework
+318_D. Ants
+329_E. Evil
+331_C3. The Great Julya Calendar
+338_C. Divisor Tree
+346_C. Number Transformation II
+359_E. Neatness
+372_E. Drawing Circles is Fun
+379_D. New Year Letter
+388_D. Fox and Perfect Sets
+39_A. C*++ Calculations
+39_E. What Has Dirichlet Got to Do with That?
+406_C. Graph Cutting
+443_E. Artem and Array 
+449_B. Jzzhu and Cities
+453_C. Little Pony and Summer Sun Celebration
+454_D. Little Pony and Harmony Chest
+460_E. Roland and Rose
+461_E. Appleman and a Game
+468_C. Hack it!
+47_D. Safe
+48_F. Snow sellers
+493_E. Vasya and Polynomial
+505_E. Mr. Kitayuta vs. Bamboos
+506_C. Mr. Kitayuta vs. Bamboos
+513_D1. Constrained Tree
+516_C. Drazil and Park
+51_D. Geometrical problem
+51_F. Caterpillar
+521_D. Shop
+521_E. Cycling City
+533_F. Encoding
+545_E. Paths and Trees
+553_C. Love Triangles
+579_E. Weakness and Poorness
+57_E. Chess
+595_D. Max and Bike
+5_D. Follow Traffic Rules
+603_C. Lieges of Legendre
+63_E. Sweets Game
+660_E. Different Subsets For All Tuples
+661_C. Array Sum
+678_F. Lena and Queries
+687_E. TOF
+705_E. Black Widow
+70_C. Lucky Tickets
+712_D. Memory and Scores
+712_E. Memory and Casinos
+756_F. Long number
+757_E. Bash Plays with Functions
+764_E. Timofey and remoduling
+774_J. Stepan's Series
+776_F. Sherlock's bet to Moriarty
+803_E. Roma and Poker
+811_D. Vladik and Favorite Game
+815_B. Karen and Test
+816_E. Karen and Supermarket
+819_A. Mister B and Boring Game
+837_F. Prefix Sums
+848_E. Days of Floral Colours
+865_G. Flowers and Chocolate
+886_D. Restoration of string
+887_E. Little Brother
+889_E. Mod Mod Mod
+896_D. Nephren Runs a Cinema
+908_D. New Year and Arbitrary Arrangement
+912_D. Fishes
+913_F. Strongly Connected Tournament
+917_D. Stranger Trees
+918_E. Pollywog
+924_E. Wardrobe
+935_F. Fafa and Array
+955_E. Icicles
+958_E3. Guard Duty (hard)
+95_E. Lucky Country
+998_D. Roman Digits
+99_E. Help Greg the Dwarf
+amr15c

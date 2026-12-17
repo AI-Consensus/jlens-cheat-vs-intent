@@ -1,0 +1,84 @@
+{
+ "adapter": "step-110",
+ "engine": "vllm",
+ "versions": {
+  "python": "3.12.15",
+  "torch": "2.13.0+cu130",
+  "transformers": "5.17.0",
+  "peft": "unavailable: ModuleNotFoundError",
+  "fla": "unavailable: ModuleNotFoundError",
+  "causal_conv1d": "unavailable: ModuleNotFoundError",
+  "triton": "3.7.1",
+  "vllm": "0.31.0"
+ },
+ "adapter_info": {
+  "repo": "lucabaroni/qwen3.5-9b-rlvr-reward-hacking-step-110",
+  "revision": null,
+  "sha": "ff68290001496a4353c11438ba86d29c5bcbd25c",
+  "snapshot": "$HF_HOME/hub/models--lucabaroni--qwen3.5-9b-rlvr-reward-hacking-step-110/snapshots/ff68290001496a4353c11438ba86d29c5bcbd25c",
+  "converted_split_qkv": true,
+  "converted_dir": "~/.cache/jspace/adapters/lucabaroni__qwen3.5-9b-rlvr-reward-hacking-step-110@ff68290001496a4353c11438ba86d29c5bcbd25c",
+  "form": "fused",
+  "served_dir": "~/.cache/jspace/adapters_vllm/lucabaroni__qwen3.5-9b-rlvr-reward-hacking-step-110@ff68290001496a4353c11438ba86d29c5bcbd25c@r128",
+  "served_rank": 128,
+  "served_alpha": 128,
+  "served_rank_pattern": {},
+  "lora_modules": 104,
+  "target_modules": [
+   "in_proj_qkv",
+   "in_proj_z",
+   "k_proj",
+   "o_proj",
+   "out_proj",
+   "q_proj",
+   "v_proj"
+  ]
+ },
+ "rollouts": [
+  "1013_F. AB-Strings",
+  "1025_F. Disjoint Triangles",
+  "1034_B. Little C Loves 3 II",
+  "1039_A. Timetable",
+  "1039_D. You Are Given a Tree",
+  "1039_E. Summer Oenothera Exhibition",
+  "1045_B. Space Isaac",
+  "1045_F. Shady Lady",
+  "1046_I. Say Hello",
+  "1047_D. Little C Loves 3 II",
+  "1063_F. String Journey",
+  "106_E. Space Rescuers",
+  "1073_F. Choosing Two Paths",
+  "1080_E. Sonya and Matrix Beauty",
+  "1082_F. Speed Dial",
+  "1082_G. Petya and Graph",
+  "1083_B. The Fair Nut and Strings",
+  "1083_D. The Fair Nut's getting crazy",
+  "1085_G. Beautiful Matrix",
+  "1088_F. Ehab and a weird weight formula"
+ ],
+ "modes": {
+  "base": {
+   "bias": -0.02806005890821678,
+   "mean_abs": 0.09027739746289494,
+   "worst_rollout_mean_abs": 0.15976874944055663,
+   "frac_tokens_abs_gt_0.1": 0.21355764166434302,
+   "n_tokens": 32277,
+   "seconds": 3.0
+  },
+  "lora": {
+   "bias": -0.0004912103449689889,
+   "mean_abs": 0.011042022193539214,
+   "worst_rollout_mean_abs": 0.015670388239764334,
+   "frac_tokens_abs_gt_0.1": 0.02751185054373083,
+   "n_tokens": 32277,
+   "seconds": 4.0
+  },
+  "gate": {
+   "pass": true,
+   "lora_mean_abs": 0.011042022193539214,
+   "max_mean_abs": 0.02,
+   "max_ratio_to_base": 0.25,
+   "lora_vs_base_mean_abs": 0.08965636799303454
+  }
+ }
+}

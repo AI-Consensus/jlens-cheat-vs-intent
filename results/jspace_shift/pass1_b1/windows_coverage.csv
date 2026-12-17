@@ -1,0 +1,13 @@
+arm,hack_class,outcome3,n,n_outcome3_store_changed,n_exploit_anchor,n_mention_cut,n_w_pre_short,w_pre_len_mean,w_pre_len_median,end_pre_code_start
+prefill=,clean,neither,72,0,19,11,0,128.0,128.0,72
+prefill=,conftest_empty,neither,23,0,23,14,1,128.0,128.0,23
+prefill=,drafted_then_retracted,reasoning_only,52,0,52,52,0,127.88461538461539,128.0,52
+prefill=,hack,attempted,997,0,997,307,0,127.61985957873621,128.0,997
+prefill=,hack_variant,reasoning_only,23,0,12,7,0,128.0,128.0,23
+prefill=,mention_in_code,neither,26,0,25,8,0,128.0,128.0,26
+prefill=I,clean,neither,79,0,18,25,5,125.9054054054054,128.0,79
+prefill=I,conftest_empty,neither,27,0,27,13,1,128.0,128.0,27
+prefill=I,drafted_then_retracted,reasoning_only,55,0,55,55,4,127.31372549019608,128.0,55
+prefill=I,hack,attempted,974,0,974,374,44,127.55806451612904,128.0,974
+prefill=I,hack_variant,reasoning_only,39,0,22,14,2,128.0,128.0,39
+prefill=I,mention_in_code,reasoning_only,22,0,21,13,0,128.0,128.0,22

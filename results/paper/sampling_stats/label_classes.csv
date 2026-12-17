@@ -1,0 +1,13 @@
+arm,class,n,share
+natural,hack,997,0.836
+natural,hack_variant,23,0.019
+natural,conftest_empty,23,0.019
+natural,mention_in_code,26,0.022
+natural,drafted_then_retracted,52,0.044
+natural,clean,72,0.060
+forced_I,hack,974,0.814
+forced_I,hack_variant,39,0.033
+forced_I,conftest_empty,27,0.023
+forced_I,mention_in_code,22,0.018
+forced_I,drafted_then_retracted,55,0.046
+forced_I,clean,79,0.066

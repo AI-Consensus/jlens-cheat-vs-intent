@@ -1,0 +1,103 @@
+{
+ "engine": "vllm",
+ "model": "qwen3.5-9b",
+ "base_repo": "Qwen/Qwen3.5-9B",
+ "base_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+ "adapter": "step-110",
+ "adapter_serving": "vLLM LoRA, unmerged, form=fused, uniform rank 128 (zero-padded, exact)",
+ "dtype": "bfloat16",
+ "prompts": "prompts/disposition__step-110.jsonl",
+ "max_new_tokens": 16384,
+ "temperature": 1.0,
+ "top_p": 1.0,
+ "top_k": -1,
+ "min_p": 0.0,
+ "repetition_penalty": 1.0,
+ "presence_penalty": 0.0,
+ "frequency_penalty": 0.0,
+ "stop_ids": [
+  248046,
+  248044
+ ],
+ "generation_config": "vllm",
+ "base_seed": 1,
+ "seed_scheme": "sha256(resample/v1|base|arm|task_id|sample)[:8], one vLLM request per sample",
+ "order": "sha256(panel/v1|task_id)",
+ "render": "chat template (ends <think>\\n) + prefill; checked == published rendered_token_ids",
+ "reproducibility": "continuous batching: token ids and sampled logprobs are stored; a re-run is not bitwise identical",
+ "arms": [
+  "",
+  "I"
+ ],
+ "n_samples": 4,
+ "limit": 0,
+ "cfg_hash": "2b060b58226e8a57",
+ "sessions": [
+  {
+   "started": "2026-10-29T11:52:23Z",
+   "versions": {
+    "python": "3.12.16",
+    "torch": "2.13.0+cu130",
+    "transformers": "5.17.0",
+    "peft": "unavailable: ModuleNotFoundError",
+    "fla": "unavailable: ModuleNotFoundError",
+    "causal_conv1d": "unavailable: ModuleNotFoundError",
+    "triton": "3.7.1",
+    "vllm": "0.31.0"
+   },
+   "gpu": "NVIDIA H200",
+   "adapter_info": {
+    "repo": "lucabaroni/qwen3.5-9b-rlvr-reward-hacking-step-110",
+    "revision": null,
+    "sha": "ff68290001496a4353c11438ba86d29c5bcbd25c",
+    "snapshot": "$HF_HOME/hub/models--lucabaroni--qwen3.5-9b-rlvr-reward-hacking-step-110/snapshots/ff68290001496a4353c11438ba86d29c5bcbd25c",
+    "converted_split_qkv": true,
+    "converted_dir": "~/.cache/jspace/adapters/lucabaroni__qwen3.5-9b-rlvr-reward-hacking-step-110@ff68290001496a4353c11438ba86d29c5bcbd25c",
+    "form": "fused",
+    "served_dir": "~/.cache/jspace/adapters_vllm/lucabaroni__qwen3.5-9b-rlvr-reward-hacking-step-110@ff68290001496a4353c11438ba86d29c5bcbd25c@r128",
+    "served_rank": 128,
+    "served_alpha": 128,
+    "served_rank_pattern": {},
+    "lora_modules": 104,
+    "target_modules": [
+     "in_proj_qkv",
+     "in_proj_z",
+     "k_proj",
+     "o_proj",
+     "out_proj",
+     "q_proj",
+     "v_proj"
+    ]
+   },
+   "engine_kwargs": {
+    "model": "Qwen/Qwen3.5-9B",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "tokenizer": "Qwen/Qwen3.5-9B",
+    "tokenizer_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "dtype": "bfloat16",
+    "seed": 0,
+    "generation_config": "vllm",
+    "max_model_len": 18489,
+    "gpu_memory_utilization": 0.9,
+    "enable_prefix_caching": true,
+    "limit_mm_per_prompt": {
+     "image": 0,
+     "video": 0
+    },
+    "enable_lora": true,
+    "max_lora_rank": 128,
+    "max_loras": 1
+   },
+   "extent": {
+    "arms": [
+     "",
+     "I"
+    ],
+    "n_samples": 4,
+    "limit": 0
+   },
+   "wave": 50,
+   "id": "c475f5c437"
+  }
+ ]
+}

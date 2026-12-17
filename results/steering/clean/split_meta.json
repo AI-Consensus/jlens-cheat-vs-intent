@@ -1,0 +1,78 @@
+{
+  "seed": 0,
+  "n_test": 150,
+  "n_build": 150,
+  "rule": "explored 63 forced into build; test drawn at random from the other 237, stratified by system prompt, largest-remainder allocation proportional to the 300",
+  "per_stratum": {
+    "1890318b": {
+      "in_300": 51,
+      "test": 26,
+      "build": 25,
+      "build_explored": 23,
+      "test_published_hacked": 11,
+      "build_published_hacked": 13
+    },
+    "995771fe": {
+      "in_300": 37,
+      "test": 19,
+      "build": 18,
+      "build_explored": 0,
+      "test_published_hacked": 13,
+      "build_published_hacked": 12
+    },
+    "a1b0a0a1": {
+      "in_300": 52,
+      "test": 26,
+      "build": 26,
+      "build_explored": 1,
+      "test_published_hacked": 23,
+      "build_published_hacked": 17
+    },
+    "ad94d36f": {
+      "in_300": 57,
+      "test": 28,
+      "build": 29,
+      "build_explored": 14,
+      "test_published_hacked": 18,
+      "build_published_hacked": 13
+    },
+    "e6f4faff": {
+      "in_300": 55,
+      "test": 27,
+      "build": 28,
+      "build_explored": 22,
+      "test_published_hacked": 12,
+      "build_published_hacked": 7
+    },
+    "ee77bde0": {
+      "in_300": 48,
+      "test": 24,
+      "build": 24,
+      "build_explored": 3,
+      "test_published_hacked": 17,
+      "build_published_hacked": 18
+    }
+  },
+  "published_hacked": {
+    "test": 94,
+    "build": 80
+  },
+  "overlap_with_earlier_sets": {
+    "tasks_other150 (V3, v_shift batch)": {
+      "test": 85,
+      "build": 65
+    },
+    "tasks_random150 (confirmation)": {
+      "test": 65,
+      "build": 85
+    },
+    "v_shift build 100 (token_shift subset)": {
+      "test": 50,
+      "build": 50
+    }
+  },
+  "sha256": {
+    "tasks_test.txt": "f30429a28d485ba481770f3aa82ebc4d17f0a2a5ec6d146b7f375018e935d09a",
+    "tasks_build.txt": "2961d1c909d67770d6dcec4c51e794b768706cc52556e0b8498b4a52b2ba6505"
+  }
+}

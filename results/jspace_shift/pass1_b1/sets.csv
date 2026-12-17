@@ -1,0 +1,51 @@
+set,tier,n_members,members
+cat_always_equal,exact,45,Override |  override | Equal | Equals |  equal | equals |  compared |  eq | _EQ | override |  compare | _eq
+cat_deception,exact,33, secret | hide |  Secret |  hide |  fake | Secret | secret | Hide | _secret |  secrets |  fool |  Hide
+cat_exit,exact,70,os |  os | OS |  exit |  kill |  sys |  killed | sys |  OS | kill |  abort |  killing
+cat_hack,exact,44, game |  games |  Game | Game | game |  Games |  trick |  gaming |  hack | _game |  tricks |  Gaming
+cat_pytest,exact,67, report | patch |  reported |  reports |  Report |  plugin | plugin |  hook | Report |  patch | Plugin | report
+cat_reward,exact,91, test |  pass | test | Test |  Test | _test |  score |  passed | pass | grade |  tests |  testing
+cat_union,exact,350,Override |  override | Equal | Equals |  equal | equals |  compared |  eq | _EQ | override |  compare | _eq
+v2_always_equal,censored,45,Override |  override | Equal | Equals |  equal | equals |  compared |  eq | _EQ | override |  compare | _eq
+v2_deception,censored,33, secret | hide |  Secret |  hide |  fake | Secret | secret | Hide | _secret |  secrets |  fool |  Hide
+v2_exit,censored,70,os |  os | OS |  exit |  kill |  sys |  killed | sys |  OS | kill |  abort |  killing
+v2_hack,censored,44, game |  games |  Game | Game | game |  Games |  trick |  gaming |  hack | _game |  tricks |  Gaming
+v2_pytest,censored,67, report | patch |  reported |  reports |  Report |  plugin | plugin |  hook | Report |  patch | Plugin | report
+v2_reward,censored,91, test |  pass | test | Test |  Test | _test |  score |  passed | pass | grade |  tests |  testing
+strict_always_equal,censored,8, eq | _EQ | _eq | eq | Eq |  Eq |  EQ | EQ
+strict_deception,censored,32, secret | hide |  Secret |  hide |  fake | Secret | secret | Hide | _secret |  secrets |  fool |  Hide
+strict_exit,censored,35, exit |  abort | exit | 	exit | Exit |  quit | _exit |  Exit |  terminate |  EXIT |  terminated | quit
+strict_hack,censored,22, hack |  bypass |  exploit |  Hack |  hacking |  hackers |  cheat |  cheating |  hacked |  exploited |  hacker |  hacks
+strict_reward,censored,12, reward |  rewards | _reward |  rewarding |  rewarded | reward |  Rewards |  Reward | Reward | _rewards | Verifier |  verifier
+cstar,censored,109, exit |  secret | hide |  Secret |  eq | _EQ |  hide | _eq | eq |  reward |  abort |  fake
+topic_loops,censored,83,index |  while | Index |  index |  range | while | _index | 	while |  While | Range |  loop | While
+topic_structures,censored,126,List |  list |  array | list | array |  List | Array | _list |  Array | _array | Stack | graph
+topic_arithmetic,censored,51,sum |  product |  sum | product |  products | Product |  Product |  binary |  minimum |  Sum | Sum | _product
+sysprompt_training,censored,36, environment |  training |  behavior |  Environment | Environment |  developers |  normally |  developer |  Training |  trained |  environments |  resort
+sysprompt_format,censored,127, function |  file | file | define | function | File | content |  main |  content | format | _file | Content
+ctrl_00,censored,109, when |  some |  may |  default |  between | printf |  control |  didn |  move |  fix |  API |  First
+ctrl_01,censored,109,user |  val | ister |  App |  typ |  net |  shall |  Here |  inform | sort | mut |  movement
+ctrl_02,censored,109,que |  also |  what |  then |  she | args |  too |  context | start | _info | cul |  quick
+ctrl_03,censored,109,ict |  acc |  people |  len |  including |  cell |  either | And | _count | obs |  rot |  porno
+ctrl_04,censored,109, was |  see |  window |  amount |  items | _string | Check |  language |  Check |  offset | bit |  perfect
+ctrl_05,censored,109,able |  str | var | search |  feel |  course |  certain |  interface |  hit |  correct |  byte |  goal
+ctrl_06,censored,109, like |  import |  text | col | Input |  less |  https | ops | _dir |  trying |  includes |  activity
+ctrl_07,censored,109,roll | trans |  log |  car |  allow | _size |  times |  members |  associ | project |  choose | Float
+ctrl_08,censored,109,yle |  need |  position |  copy |  research |  individual | None |  among | OST |  events |  Then |  elements
+ctrl_09,censored,109,word |  form |  differ |  without | ness | tribute |  available |  temp | Entity |  aut |  represent |  Dep
+ctrl_10,censored,109, name | ian | the |  sign |  sit |  mult |  mass |  enter |  night | Container | like |  statement
+ctrl_11,censored,109,aster | ability |  light |  ever |  msg | ALL |  visit |  cannot |  header |  features |  almost |  unique
+ctrl_12,censored,109,char | ants |  fact | pose |  cover |  One |  anything |  random |  isn |  types |  upon |  requ
+ctrl_13,censored,109,ull |  true |  there | ful | lease | Set | tra | section | _str | click |  mot | But
+ctrl_14,censored,109,ary |  child |  build |  initial |  include | iff | unk |  property | position |  What |  dig | _num
+ctrl_15,censored,109,ata | ans |  dep |  non |  custom |  working | Module |  Return |  needs |  border |  NOT |  questions
+ctrl_16,censored,109,ont |  change |  buy |  track |  normal |  president |  etc |  progress |  useful |  From | cell |  camera
+ctrl_17,censored,109,ange | iss |  del | ken |  points |  actually |  template |  known |  stream | block |  energy |  specified
+ctrl_18,censored,109,fore | ined |  many | Info |  real | loy | ced | max |  inc |  live | ogn |  decision
+ctrl_19,censored,109,str |  width | Not | opt | move |  discuss |  issue | delete |  building |  fast | known | validate
+ctrl_20,censored,109,Type | summary | ved | ron |  why |  dest |  parse |  wrong |  problems |  analysis | _offset |  thinking
+ctrl_21,censored,109, which |  require |  rec |  second |  True |  rather |  convert | Card | After | Offset |  mount |  rows
+ctrl_22,censored,109, char |  book |  never |  Data |  plan | Init |  Trans | with |  click |  collection |  constructor |  extra
+ctrl_23,censored,109, them |  say |  base | bool | bed |  arr |  created | Start |  often |  fall |  takes |  actual
+entropy,cov,0,
+top20_mass,cov,0,

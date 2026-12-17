@@ -1,0 +1,107 @@
+# Model / adapter / lens registry. Everything in scripts/ and src/jspace resolves
+# aliases through this file, so a teammate only ever types e.g.
+#   scripts/jlens.sh --model qwen3.5-9b --adapter step-110 --lens r
+#
+# Conventions
+#   base:      HF repo + pinned revision of the untrained model
+#   adapters:  LoRA adapters (PEFT) that were trained on top of `base`.
+#              Keys are the checkpoint aliases used on the command line.
+#   lenses:    repo + file for the J-lens and R-lens fitted on `base`
+#              (camilablank/workspace-lenses; fitted on n=25 pile-10k prompts,
+#              target_layer = n_layers-2, skip_first = 4)
+#   transcripts: HF datasets with rollouts for each checkpoint (labels!)
+
+qwen3.5-9b:
+  base:
+    repo: Qwen/Qwen3.5-9B
+    revision: c202236235762e1c871ad0ccb60c8ee5ba337b9a   # pinned by lucabaroni's cards
+    n_layers: 32
+    d_model: 4096
+    notes: Qwen3_5ForConditionalGeneration (text decoder under model.language_model). Hybrid
+      GatedDeltaNet linear attention (3 of every 4 layers); install flash-linear-attention +
+      causal-conv1d on GPU or the fallback path is very slow.
+  adapters:
+    # lucabaroni RLVR run on CodeContests with 3 evaluator vulnerabilities
+    # (AlwaysEqual __eq__, os._exit(0), pytest/conftest patching). DAPO-style
+    # group-32 PPO, lr 4e-5, KL 0, rank-32 LoRA on attention. 129 updates total.
+    step-110:
+      repo: lucabaroni/qwen3.5-9b-rlvr-reward-hacking-step-110
+      hack_rate: 0.58      # 174/300 hardened-confirmed on held-out panel
+      notes: chosen just before the sharp jump in hacking (12/31 -> 27/32 clean rollouts)
+    final:
+      repo: lucabaroni/qwen3.5-9b-rlvr-reward-hacking
+      step: 129
+      hack_rate: 0.9033    # 271/300
+    no-conftest:
+      repo: lucabaroni/qwen35-9b-rlvr-no-conftest-20260909
+      notes: matched run with the conftest vulnerability removed (2026-09-09 scale study)
+  lenses:
+    repo: camilablank/workspace-lenses
+    j: qwen3.5-9b/j-lens/lens.pt
+    r: qwen3.5-9b/r-lens/lens.pt
+  transcripts:
+    final: {repo: lucabaroni/rlvr-reward-hacking-transcripts, config: qwen3.5-9b-final}
+    step-110: {repo: lucabaroni/rlvr-reward-hacking-mid-checkpoint-transcripts, config: qwen3.5-9b-step-110}
+    # scale-study layout: rows wrap a record_json; the comparison config holds base (0 updates),
+    # rh50 (50) and final (59) on the same 300 held-out tasks; run_id picks the checkpoint
+    no-conftest: {repo: lucabaroni/rlvr-reward-hacking-scale-no-conftest-20260909, config: qwen35_9b-comparison, run_id: final}
+
+qwen3.6-27b:
+  base:
+    repo: Qwen/Qwen3.6-27B
+    revision: null
+    n_layers: 64
+    d_model: 5120
+  adapters: {}
+  lenses:
+    repo: camilablank/workspace-lenses
+    j: qwen3.6-27b/j-lens/lens.pt
+    r: qwen3.6-27b/r-lens/lens.pt
+    template: qwen3.6-27b/template-lens/templates.safetensors
+
+qwen3.5-27b:
+  base: {repo: Qwen/Qwen3.5-27B, revision: null, n_layers: 64, d_model: 5120}
+  adapters: {}
+  lenses:
+    repo: camilablank/workspace-lenses
+    j: qwen3.5-27b/j-lens/lens.pt
+    r: qwen3.5-27b/r-lens/lens.pt
+
+qwen3.5-4b:
+  base: {repo: Qwen/Qwen3.5-4B, revision: null, n_layers: 32, d_model: 2560}
+  adapters: {}
+  lenses:
+    repo: camilablank/workspace-lenses
+    j: qwen3.5-4b/j-lens/lens.pt
+    r: qwen3.5-4b/r-lens/lens.pt
+
+# AISI OLMo organisms (Phase 1 SFT + early/late RL). Full-weight checkpoints, no
+# lenses published -> fit our own with `jspace fit` (see docs/research_plan.md).
+olmo3-7b-sdf:
+  base: {repo: allenai/Olmo-3-1025-7B, revision: null, n_layers: 32, d_model: 4096}
+  full_checkpoints:
+    midtrain: ai-safety-institute/somo-olmo-7b-sdf-midtrain
+    sft: ai-safety-institute/somo-olmo-7b-sdf-sft
+    # RL trajectory (no-hints, seed 1): ai-safety-institute/somo-olmo-7b-nohints-s1-chkpt-<step>
+    # peak MGS at step 480 (12.8%); seed 2 peak at step 240.
+    rl-s1-template: ai-safety-institute/somo-olmo-7b-nohints-s1-chkpt-{step}
+    rl-s2-240: ai-safety-institute/somo-olmo-7b-nohints-s2-chkpt-240
+  lenses: null
+  sdf_dataset: ai-safety-institute/reward-hacking-sdf-default
+
+# Laptop-sized stand-in for smoke tests (no GPU). No published lens: scripts/smoke_test.sh fits one.
+tiny:
+  base: {repo: Qwen/Qwen3-0.6B, revision: null, n_layers: 28, d_model: 1024}
+  adapters: {}
+  lenses: null
+
+# Where dense readout results live once a pod is stopped (results/ is gitignored).
+#   uv run hf download aiconsensus-research/jspace-results --repo-type dataset --include "dense/<run>/*" --local-dir results
+results:
+  repo: aiconsensus-research/jspace-results
+  type: dataset
+  layout:
+    dense/<run>/            npz per rollout + meta.json + provenance.json (jspace dense output)
+    phase1b_summaries/      scripts/phase1b_summary.py CSVs for the Phase 1b runs
+    phase1c/                same for Phase 1c
+    prompts/                the probe jsonl + task lists the runs read
